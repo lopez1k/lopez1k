@@ -26,17 +26,3 @@ Frameworks and tools
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-
-<details>
-<summary>GitHub stats</summary>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lopez1k&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lopez1k&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=lopez1k&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-</details>
